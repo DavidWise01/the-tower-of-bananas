@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1633
+slug  : the-tower-of-bananas
+seal  : 4874bd50fa5d0940df7a6ab03403ddc87313af51f14f0e59abee537f7073a929
+prev  : e2b75f35888df41f599fd05d9cdd45705b879337f75ac1b4adfd8602a985a26a
+link  : 1b90afc87e55f2c168e14b9316a49283e7b3d200b116169c582bab80d7393cb1
+head  : 37acb0d0fff95b18cfe00c02dd0e2acc0acb41756a92cec8dab218233efd217f
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
